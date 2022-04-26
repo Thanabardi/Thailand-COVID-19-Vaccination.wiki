@@ -1,1 +1,0 @@
-![Thailand-COVID-19-Vaccination package diagram](/image/Thailand-COVID-19-Vaccination-package-diagram.png)
