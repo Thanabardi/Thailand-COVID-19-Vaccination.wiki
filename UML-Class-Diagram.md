@@ -1,0 +1,1 @@
+[[https://github.com/Thanabardi/Thailand-COVID-19-Vaccination/blob/main/image/Thailand-COVID-19-Vaccination-UML-class-diagram.png|alt=Thailand-COVID-19-UML class diagram]]
