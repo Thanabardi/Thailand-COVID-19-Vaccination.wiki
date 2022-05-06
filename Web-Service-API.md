@@ -1,5 +1,3 @@
-# Web Service API
-
 The web services provide data access to the public, but only registered staff can modify and update data.
 
 ## Authentication
