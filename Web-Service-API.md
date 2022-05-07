@@ -108,7 +108,7 @@ To update vaccination count by province id.
 Example Request:    
 `PATCH /api/vaccine-dose/update/1`
 
-    Authorization: Bearer eyJhbGdvcmlJIUzI1Ni…
+    Authorization: eyJhbGdvcmlJIUzI1Ni…
     Host: thailand-vaccination.com
     Accept: application/json
     Content-Type: application/json
